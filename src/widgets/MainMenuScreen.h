@@ -16,6 +16,7 @@ public slots:
     void prevPageClicked();
     void nextPageClicked();
     void saveLayoutClicked();
+    void toggleFullscreen();
 
 protected:
     void addPageFlipper();

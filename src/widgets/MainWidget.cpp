@@ -205,9 +205,6 @@ void MainWidget::startDash ()
 
     m_widget->update();
 
-#ifdef Q_OS_WINDOWS
-    showFullScreen();
-#endif
     m_inDash = true;
     DBG_MSG << this->height();
 }

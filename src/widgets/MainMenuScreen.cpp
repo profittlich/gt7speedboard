@@ -40,10 +40,30 @@ MainMenuScreen::MainMenuScreen (MainWidget * parent, PDash dash, PState pstate) 
     addPageFlipper();
     addButton ("LAPS", this, &MainMenuScreen::lapsClicked);
     addButton ("SAVE LAYOUT", this, &MainMenuScreen::saveLayoutClicked);
+#if !defined(Q_OS_ANDROID) && !defined(Q_OS_IOS)
+    addButton ("FULLSCREEN", this, &MainMenuScreen::toggleFullscreen);
+#endif
     addButton ("RESET DATA", this, &MainMenuScreen::resetClicked);
     addButton ("EXIT DASH", this, &MainMenuScreen::exitClicked);
 
     layout()->insertStretch(layout()->count()-2);
+}
+
+void MainMenuScreen::toggleFullscreen()
+{
+    QWidget * p = dynamic_cast<QWidget*> (parent());
+    if (p)
+    {
+        if (p->isFullScreen())
+        {
+            p->showNormal();
+        }
+        else
+        {
+            p->showFullScreen();
+        }
+        deleteLater();
+    }
 }
 
 void MainMenuScreen::exitClicked()
