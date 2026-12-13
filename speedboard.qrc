@@ -94,5 +94,10 @@
         <file>assets/BrakeBoard.sblayout</file>
         <file>assets/Fuel.sblayout</file>
         <file>assets/tracks/SUGO International Racing Course - Full Course.gt7track</file>
+        <file>assets/tracks/Autumn Ring - West.gt7track</file>
+        <file>assets/tracks/Autumn Ring - East.gt7track</file>
+        <file>assets/tracks/Autumn Ring - Grand Prix.gt7track</file>
+        <file>assets/tracks/Autumn Ring - Main Course.gt7track</file>
+        <file>assets/tracks/Autumn Ring - Mini.gt7track</file>
     </qresource>
 </RCC>

@@ -204,10 +204,12 @@ QPair<size_t, float> Lap::findClosestPoint(PPoint p, size_t start, float cancelR
 
 void Lap::appendTelemetryPoint(PTelemetryPoint p)
 {
+#ifndef DISABLE_TRACK_DETECTION
     if (!m_trackDetector.isNull())
     {
         m_trackDetector->addPoint(p);
     }
+#endif
     /*if (!m_points.empty() && p->position().distanceTo(m_points.back()->position()) > 5.0)
     {
         invalidate();

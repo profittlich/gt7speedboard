@@ -3,37 +3,6 @@
 #include "LapsMenuScreen.h"
 #include <QFileDialog>
 
-/*
- *  Menu structure
- *
- *  NEXT PAGE
- *  PREV PAGE
- *  RESET DATA
- *  laps
- *      REF-A
- *          CLEAR REF-A
- *          SAVE BEST AS REF-A
- *          save opt as ref-a
- *          IMPORT REF-A
- *          EXPORT REF-A
- *      ref-b
- *      ref-c
- *      best
- *          export best lap
- *      opt
- *          export opt lap
- *      last
- *          export last lap
- *      all
- *          export all laps
- *  layout
- *      save layout
- *      save layout as
- *      export layout
- *  EXIT DASH
- *
- */
-
 // Main menu
 MainMenuScreen::MainMenuScreen (MainWidget * parent, PDash dash, PState pstate) : MenuScreen(parent, dash, pstate)
 {
