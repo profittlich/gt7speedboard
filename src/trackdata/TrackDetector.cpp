@@ -13,7 +13,7 @@ void TrackDetector::addPoint(PPoint p)
         {
             verbose = true;
         }
-        if(!i->isOnTrack(p, curIndex, std::max(0, m_indexes[i]), verbose))
+        if(!i->isOnTrack(p, curIndex, std::max(0, m_indexes[i]-2), verbose))
         {
             toRemove.append(i);
         }

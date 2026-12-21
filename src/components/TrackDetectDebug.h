@@ -20,12 +20,14 @@ public:
     static QMap<QString, Action> actions ();
     static QString componentId ();
 
+    bool eventFilter(QObject *obj, QEvent *event) override;
 
 private:
     QWidget * m_widget = nullptr;
     ColorLabel * m_label = nullptr;
     Graph * m_graph = nullptr;
     PTrackDetector m_detect;
+    int m_prevIndex = 0;
     float m_maxDist = 0;
     float m_counter = 0;
 };
